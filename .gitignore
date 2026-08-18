@@ -2,3 +2,12 @@ data/
 /data/
 .DS_Store
 .ipynb_checkpoints/
+conformal_survival/
+/conformal_survival/
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+pixi.lock
+.fake
+.pyc
+src/__pycache__/

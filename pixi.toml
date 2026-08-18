@@ -1,0 +1,32 @@
+[workspace]
+authors = ["BERTHÉ Zié  <zie.berthe@polytechnique.edu>"]
+channels = ["conda-forge"]
+name = "SigBERT_MIMIC"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "==3.10"
+numpy = ">=1.26.4,<2"
+pandas = "==2.2.3"
+scipy = "==1.13.1"
+transformers = "==4.40.0"
+lifelines = "==0.30.0"
+scikit-learn = ">=1.6,<1.7"
+tqdm = "==4.66.0"
+matplotlib = "==3.8.0"
+seaborn = "==0.13.0"
+setuptools = ">=84.0.0,<85"
+wheel = ">=0.47.0,<0.48"
+ipykernel = ">=7.3.0,<8"
+skglm = ">=0.5,<0.6"
+
+[pypi-dependencies]
+torch = ">=2.13.0, <3"
+tensorflow = ">=2.21.0, <3"
+iisignature = "*"
+
+[pypi-options]
+no-build-isolation = ["iisignature"]
